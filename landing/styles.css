@@ -83,6 +83,7 @@
   --program-px: 0px;
   --program-py: 32px;
   --h2-size: 32px;
+  --h2-track: -1.9085px;
   --h2-lh: 40px;
   --date-size: 18px;
   --date-lh: 26px;
@@ -269,7 +270,7 @@ a { color: inherit; }
   font-weight: 600;
   font-size: var(--h2-size);
   line-height: var(--h2-lh);
-  letter-spacing: -0.015em;
+  letter-spacing: var(--h2-track);
   color: var(--ink-strong);
 }
 
@@ -621,6 +622,7 @@ a { color: inherit; }
     --program-px: 32px;
     --program-py: 40px;
     --h2-size: 40px;
+    --h2-track: -0.015em;
     --h2-lh: 48px;
     --feat-title-size: 32px;
     --feat-title-lh: 37px;
@@ -677,7 +679,7 @@ a { color: inherit; }
 
   .featured { border-radius: 28px; box-shadow: 0 12px 40px rgba(27, 86, 90, 0.05); }
 
-  .featured__head { padding: 33px 40px; }
+  .featured__head { padding: 32px 24px; }
 
   .featured__meta { gap: 12px; }
   .featured__time { font-size: 18px; line-height: 26px; }
@@ -751,7 +753,7 @@ a { color: inherit; }
 
   .row { gap: 0; padding: 30px 0; }
 
-  .featured__head { padding: 33px 40px; }
+  .featured__head { padding: 32px 40px; }
 
   .featured__body { padding: 24px; }
   .moderator { padding: 24px; }
@@ -768,7 +770,7 @@ a { color: inherit; }
 
   .session { padding: 24px 0 40px; }
   .session__card { padding: 40px 64px 72px 40px; min-height: 320px; border-radius: 32px; }
-  .session__text { line-height: 41.6px; letter-spacing: -0.0424em; }
+  .session__text { line-height: 41.6px; letter-spacing: -1.5px; }
   .session__logo { right: 24px; bottom: 24px; width: 400px; height: 190px; }
 
   .footer { padding: 48px 40px; }
@@ -815,6 +817,7 @@ a { color: inherit; }
   .session { padding: 24px 120px 80px; }
   .session__card { padding: 72px; }
   .footer { padding: 48px 120px; }
+  .featured__head { padding-top: 33px; }
 }
 
 /* 1920 */
@@ -831,6 +834,7 @@ a { color: inherit; }
   .program__title { height: auto; }
   .session { padding: 24px 120px 64px; }
   .session__card { padding: 48px 56px 72px; }
+  .featured__head { padding-top: 32px; }
 }
 
 @media (min-width: 1024px) {
@@ -856,7 +860,11 @@ a { color: inherit; }
 
 @media (min-width: 1280px) {
   .hero__bg { background-image: url("assets/hero-card-1280.webp"); }
-  .featured__head { background-image: url("assets/breakfast-banner-1280.webp"); }
+  .featured__head {
+    background-image: url("assets/breakfast-banner-1280.webp");
+    background-size: auto 100%;
+    background-position: right center;
+  }
 }
 
 @media (min-width: 1728px) {
