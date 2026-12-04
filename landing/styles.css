@@ -4,6 +4,9 @@
   font-weight: 300;
   font-style: normal;
   font-display: swap;
+  ascent-override: 81%;
+  descent-override: 19%;
+  line-gap-override: 0%;
 }
 
 @font-face {
@@ -12,6 +15,9 @@
   font-weight: 400;
   font-style: normal;
   font-display: swap;
+  ascent-override: 83%;
+  descent-override: 17%;
+  line-gap-override: 0%;
 }
 
 @font-face {
@@ -20,6 +26,9 @@
   font-weight: 600;
   font-style: normal;
   font-display: swap;
+  ascent-override: 81%;
+  descent-override: 19%;
+  line-gap-override: 0%;
 }
 
 @font-face {
@@ -28,6 +37,9 @@
   font-weight: 500;
   font-style: normal;
   font-display: swap;
+  ascent-override: 81%;
+  descent-override: 19%;
+  line-gap-override: 0%;
 }
 
 @font-face {
@@ -36,6 +48,9 @@
   font-weight: 400;
   font-style: normal;
   font-display: swap;
+  ascent-override: 81%;
+  descent-override: 19%;
+  line-gap-override: 0%;
 }
 
 :root {
@@ -420,6 +435,8 @@ a { color: inherit; }
 }
 
 .featured__art { position: absolute; pointer-events: none; }
+.featured__art img { display: block; width: 100%; height: 100%; }
+.featured__br { display: none; }
 
 .featured__art--desktop { display: none; }
 
@@ -556,7 +573,7 @@ a { color: inherit; }
 /* Session (GigaChat) */
 .session {
   background: #fff;
-  padding: 16px var(--hero-px) 32px;
+  padding: 16px 0 32px;
 }
 
 .session__card {
@@ -568,9 +585,7 @@ a { color: inherit; }
   margin: 0 auto;
   padding: 24px 16px 160px;
   border-radius: 24px;
-  background:
-    radial-gradient(60% 90% at 100% 100%, rgba(173, 247, 244, 0.95), rgba(173, 247, 244, 0) 70%),
-    linear-gradient(135deg, #dcffd0 0%, #d3fbe3 55%, #c3f9ec 100%);
+  background: linear-gradient(90deg, #ebfef8 0, #e6fdf7 384px, #e4fdf7 640px, #dcfcf5 1024px, #d7fbf3 1280px);
 }
 
 .session__text {
@@ -586,7 +601,7 @@ a { color: inherit; }
 
 .session__logo {
   position: absolute;
-  right: 0;
+  right: 16px;
   bottom: 16px;
   width: 280px;
   height: 132px;
@@ -611,9 +626,15 @@ a { color: inherit; }
   line-height: 20px;
 }
 
-.footer__contacts { display: flex; flex-direction: column; gap: 12px; }
+.footer__contacts { display: flex; flex-direction: column; gap: 8px; }
 .footer__mail { color: inherit; text-decoration: none; }
 .footer__mail:hover { text-decoration: underline; }
+
+@media (max-width: 767px) {
+  .schedule > .row:first-child { padding: 0 16px; border-bottom: 0; }
+  .schedule > .row:first-child .row__title { padding-top: 16px; }
+  .row--plain { row-gap: 16px; }
+}
 
 /* 768 */
 @media (min-width: 768px) {
@@ -631,8 +652,6 @@ a { color: inherit; }
     --program-py: 40px;
     --h2-size: 40px;
     --h2-lh: 48px;
-    --date-size: 20px;
-    --date-lh: 24px;
     --feat-title-size: 32px;
     --feat-title-lh: 37px;
     --feat-title-track: -0.0424em;
@@ -643,8 +662,7 @@ a { color: inherit; }
   .hero__head { gap: 32px; }
   .hero__cta { width: auto; }
 
-  .btn { width: 280px; height: 64px; padding: 16px 16px 16px 24px; }
-  .hero__date { font-size: 20px; line-height: 24px; }
+  .btn { width: 280px; height: 56px; padding: 12px 16px 12px 24px; }
 
   .row {
     display: flex;
@@ -710,6 +728,7 @@ a { color: inherit; }
   }
 
   .featured__body { padding: 20px; }
+  .speakers__head { padding-top: 24px; }
 
   .moderator {
     flex-direction: row;
@@ -724,9 +743,9 @@ a { color: inherit; }
   .moderator__icon img { width: 29px; height: 29px; }
   .moderator__text { width: auto; flex: 1 1 0; min-width: 0; }
 
-  .speaker { background-image: linear-gradient(158deg, #fff 3.67%, #fbfdfd 96.33%); }
+  .speaker { flex-basis: 327px; background-image: linear-gradient(158deg, #fff 3.67%, #fbfdfd 96.33%); }
 
-  .session { padding: 16px var(--hero-px) 40px; }
+  .session { padding: 40px 0; }
 
   .session__card {
     min-height: 308px;
@@ -739,13 +758,14 @@ a { color: inherit; }
   .session__logo { right: 16px; bottom: 16px; width: 346px; height: 164px; }
 
   .footer { padding: 32px; }
+  .footer__contacts { gap: 12px; }
 
   .footer__info {
     flex-direction: row;
     align-items: flex-end;
     gap: 16px;
     font-size: 16px;
-    line-height: 1.4;
+    line-height: 22px;
   }
 
   .footer__info > p { margin-left: auto; }
@@ -763,16 +783,24 @@ a { color: inherit; }
     --program-py: 40px;
     --h2-size: 48px;
     --h2-lh: 60px;
+    --date-size: 20px;
+    --date-lh: 24px;
     --feat-title-size: 36px;
     --feat-title-lh: 41.6px;
   }
 
+
+  .btn { height: 64px; padding: 16px 16px 16px 24px; }
+  .hero__date { font-size: 20px; line-height: 24px; }
+
+  .row { gap: 0; padding: 30px 0; }
 
   .featured__head { padding: 33px 40px; }
   .featured__art--desktop { top: auto; bottom: -1px; width: 475px; height: 290px; transform: none; }
 
   .featured__body { padding: 24px; }
   .moderator { padding: 24px; }
+  .speakers__head { padding-top: 32px; }
 
   .speakers {
     display: grid;
@@ -783,6 +811,7 @@ a { color: inherit; }
 
   .speaker { flex: none; }
 
+  .session { padding: 24px 0 40px; }
   .session__card { padding: 40px 64px 72px 40px; min-height: 320px; border-radius: 32px; }
   .session__text { line-height: 41.6px; letter-spacing: -0.0424em; }
   .session__logo { right: 24px; bottom: 24px; width: 400px; height: 190px; }
@@ -827,8 +856,37 @@ a { color: inherit; }
     --program-py: 80px;
   }
 
-  .hero__card { height: 616px; justify-content: space-between; }
+  .hero__card { height: 616px; }
+  .program__title { height: 65px; }
   .session { padding: 24px 120px 80px; }
   .session__card { padding: 72px; }
   .footer { padding: 48px 120px; }
+  .speaker:last-child { order: -1; }
+}
+
+/* 1920 */
+@media (min-width: 1920px) {
+  :root {
+    --hero-px: 80px;
+    --hero-card-px: 56px;
+    --program-py: 64px;
+    --date-size: 18.7px;
+    --date-lh: 26px;
+  }
+
+  .speaker:last-child { order: 0; }
+
+  .hero__card { height: auto; max-width: 1760px; }
+  .hero__bg { transform: translate(-50%, -50%) scale(1.1828); }
+  .program__title { height: auto; }
+  .session { padding: 24px 120px 64px; }
+  .session__card { padding: 48px 56px 72px; }
+}
+
+@media (min-width: 1024px) {
+  .footer__br { display: none; }
+}
+
+@media (min-width: 768px) and (max-width: 1023px) {
+  .featured__br { display: inline; }
 }
