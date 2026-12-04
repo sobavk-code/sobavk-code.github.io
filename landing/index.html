@@ -11,10 +11,7 @@
 
 <header class="hero">
   <div class="hero__card">
-    <div class="hero__bg" aria-hidden="true">
-      <img class="hero__marble" src="assets/hero-bg.png" alt="">
-      <div class="hero__ellipse"><img src="assets/ellipse.svg" alt=""></div>
-    </div>
+    <div class="hero__bg" aria-hidden="true"></div>
 
     <div class="hero__head">
       <div class="logo" role="img" aria-label="Минпросвещения России, СберОбразование, Сбер 185">
@@ -60,12 +57,6 @@
               <span class="tag tag--glass">Деловой завтрак</span>
             </div>
             <h3 class="featured__title">Искусственный интеллект <br class="featured__br">для&nbsp;суверенного российского<br class="featured__br"> образования</h3>
-            <picture class="featured__art featured__art--desktop">
-              <source media="(min-width: 1280px)" srcset="assets/session-art.svg">
-              <source media="(min-width: 1024px)" srcset="assets/session-art-1024.svg">
-              <img src="assets/session-art-768.svg" alt="">
-            </picture>
-            <img class="featured__art featured__art--mobile" src="assets/session-art-mobile.svg" alt="">
           </div>
 
           <div class="featured__body">
@@ -149,7 +140,11 @@
 <section class="session">
   <div class="session__card">
     <p class="session__text">Сессия «Искусственный интеллект для суверенного российского образования» подготовлена с помощью</p>
-    <img class="session__logo" src="assets/gigachat.svg" alt="ГигаЧат 4">
+    <picture class="session__logo">
+      <source media="(min-width: 1024px)" srcset="assets/gigachat-desktop.webp">
+      <source media="(min-width: 768px)" srcset="assets/gigachat-768.webp">
+      <img src="assets/gigachat-360.webp" alt="ГигаЧат 4" width="280" height="132">
+    </picture>
   </div>
 </section>
 

@@ -140,41 +140,12 @@ a { color: inherit; }
 
 .hero__bg {
   position: absolute;
+  inset: 0;
   z-index: -1;
-  top: 50%;
-  left: calc(50% + 23px);
-  width: 1488px;
-  height: 672px;
-  transform: translate(-50%, -50%);
-  overflow: hidden;
-  background: #f4f3f7;
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
   pointer-events: none;
-}
-
-.hero__marble {
-  position: absolute;
-  left: 305px;
-  top: 110px;
-  width: 1127px;
-  height: 508px;
-  object-fit: cover;
-}
-
-.hero__ellipse {
-  position: absolute;
-  left: calc(50% + 0.5px);
-  top: -408px;
-  width: 3383px;
-  height: 663px;
-  transform: translateX(-50%);
-}
-
-.hero__ellipse img {
-  position: absolute;
-  left: -5.91%;
-  top: -30.17%;
-  width: 111.82%;
-  height: 160.34%;
 }
 
 .hero__head {
@@ -404,7 +375,9 @@ a { color: inherit; }
   min-height: 290px;
   padding: 24px 16px;
   border-bottom: 1px solid #d9eae9;
-  background-image: linear-gradient(121deg, #f3fbfc 9.229%, #e0f4f8 49.168%, #ccf6e8 91.603%);
+  background-image: url("assets/breakfast-banner-360.webp");
+  background-size: 100% 100%;
+  background-repeat: no-repeat;
 }
 
 .featured__meta {
@@ -434,19 +407,7 @@ a { color: inherit; }
   text-wrap: pretty;
 }
 
-.featured__art { position: absolute; pointer-events: none; }
-.featured__art img { display: block; width: 100%; height: 100%; }
 .featured__br { display: none; }
-
-.featured__art--desktop { display: none; }
-
-.featured__art--mobile {
-  bottom: -16px;
-  left: calc(50% + 92px);
-  width: 260px;
-  height: 233px;
-  transform: translateX(-50%);
-}
 
 .featured__body { padding: 16px 12px; }
 
@@ -614,6 +575,8 @@ a { color: inherit; }
   height: 132px;
 }
 
+.session__logo img { display: block; width: 100%; height: 100%; }
+
 /* Footer */
 .footer {
   padding: 24px 16px;
@@ -664,8 +627,6 @@ a { color: inherit; }
     --feat-title-track: -0.0424em;
   }
 
-  .hero__bg { left: 50%; }
-  .hero__marble { left: -101px; top: -109px; width: 1731px; height: 781px; }
   .hero__head { gap: 32px; }
   .hero__cta { width: auto; }
 
@@ -716,23 +677,11 @@ a { color: inherit; }
 
   .featured { border-radius: 28px; box-shadow: 0 12px 40px rgba(27, 86, 90, 0.05); }
 
-  .featured__head {
-    padding: 33px 40px;
-    background-image: linear-gradient(155deg, #f3fbfc 9.229%, #e0f4f8 49.168%, #ccf6e8 91.603%);
-  }
+  .featured__head { padding: 33px 40px; }
 
   .featured__meta { gap: 12px; }
   .featured__time { font-size: 18px; line-height: 26px; }
 
-  .featured__art--mobile { display: none; }
-  .featured__art--desktop {
-    display: block;
-    top: 50%;
-    right: 0;
-    width: 363px;
-    height: 290px;
-    transform: translateY(-50%);
-  }
 
   .featured__body { padding: 20px; }
   .speakers__head { padding-top: 24px; }
@@ -803,7 +752,6 @@ a { color: inherit; }
   .row { gap: 0; padding: 30px 0; }
 
   .featured__head { padding: 33px 40px; }
-  .featured__art--desktop { top: auto; bottom: -1px; width: 475px; height: 290px; transform: none; }
 
   .featured__body { padding: 24px; }
   .moderator { padding: 24px; }
@@ -838,7 +786,6 @@ a { color: inherit; }
     --feat-title-lh: 52px;
   }
 
-  .featured__art--desktop { top: 50%; bottom: auto; right: 0.4px; width: 536.6px; height: 321.5px; transform: translateY(-50%); }
   .featured__body { padding: 32px; }
 
   .speakers { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
@@ -881,7 +828,6 @@ a { color: inherit; }
   }
 
   .hero__card { height: auto; max-width: 1760px; }
-  .hero__bg { transform: translate(-50%, -50%) scale(1.1828); }
   .program__title { height: auto; }
   .session { padding: 24px 120px 64px; }
   .session__card { padding: 48px 56px 72px; }
@@ -893,4 +839,30 @@ a { color: inherit; }
 
 @media (min-width: 768px) and (max-width: 1023px) {
   .featured__br { display: inline; }
+}
+
+/* Figma exports per breakpoint: hero card, breakfast banner, GigaChat logo */
+.hero__bg { background-image: url("assets/hero-card-360.webp"); }
+
+@media (min-width: 768px) {
+  .hero__bg { background-image: url("assets/hero-card-768.webp"); }
+  .featured__head { background-image: url("assets/breakfast-banner-768.webp"); }
+}
+
+@media (min-width: 1024px) {
+  .hero__bg { background-image: url("assets/hero-card-1024.webp"); }
+  .featured__head { background-image: url("assets/breakfast-banner-1024.webp"); }
+}
+
+@media (min-width: 1280px) {
+  .hero__bg { background-image: url("assets/hero-card-1280.webp"); }
+  .featured__head { background-image: url("assets/breakfast-banner-1280.webp"); }
+}
+
+@media (min-width: 1728px) {
+  .hero__bg { background-image: url("assets/hero-card-1728.webp"); }
+}
+
+@media (min-width: 1920px) {
+  .hero__bg { background-image: url("assets/hero-card-1920.webp"); }
 }
