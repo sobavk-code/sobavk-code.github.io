@@ -1,3 +1,35 @@
+@font-face {
+  font-family: "SB Sans Display";
+  src: url("fonts/SBSansDisplay-Light.woff2") format("woff2");
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "SB Sans Display";
+  src: url("fonts/SBSansDisplay-Regular.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "SB Sans Text";
+  src: url("fonts/SBSansText-Medium.woff2") format("woff2");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "SB Sans Text";
+  src: url("fonts/SBSansDisplay-Regular.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
 :root {
   --ink: #1e1f1c;
   --ink-strong: #2e3c43;
@@ -10,8 +42,8 @@
   --tag-ink: #07695e;
   --line: #dce7e9;
   --card-border: #d6e8e7;
-  --font-display: "SB Sans Display", "SB Sans Text", Inter, system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
-  --font-text: "SB Sans Text", "SB Sans Display", Inter, system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+  --font-display: "SB Sans Display", system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+  --font-text: "SB Sans Text", system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
 
   --hero-gap: 8px;
   --hero-px: 8px;
@@ -167,7 +199,7 @@ a { color: inherit; }
 .hero__title {
   width: 100%;
   font-family: var(--font-display);
-  font-weight: 600;
+  font-weight: 400;
   font-size: var(--h1-size);
   line-height: var(--h1-lh);
   letter-spacing: var(--h1-track);
@@ -240,7 +272,7 @@ a { color: inherit; }
 .program__title {
   padding-top: 10px;
   font-family: var(--font-display);
-  font-weight: 600;
+  font-weight: 400;
   font-size: var(--h2-size);
   line-height: var(--h2-lh);
   letter-spacing: -0.015em;
@@ -426,7 +458,7 @@ a { color: inherit; }
 .moderator__name {
   padding-top: 4px;
   font-family: var(--font-display);
-  font-weight: 600;
+  font-weight: 400;
   font-size: 24px;
   line-height: 32px;
   letter-spacing: -0.0625em;
@@ -498,7 +530,7 @@ a { color: inherit; }
 
 .speaker__name {
   font-family: var(--font-display);
-  font-weight: 600;
+  font-weight: 400;
   font-size: 20px;
   line-height: 32px;
   letter-spacing: -0.05em;
