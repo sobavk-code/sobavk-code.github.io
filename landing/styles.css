@@ -15,6 +15,14 @@
 }
 
 @font-face {
+  font-family: "SB Sans Display";
+  src: url("fonts/SBSansDisplay-Semibold.woff2") format("woff2");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
   font-family: "SB Sans Text";
   src: url("fonts/SBSansText-Medium.woff2") format("woff2");
   font-weight: 500;
@@ -199,7 +207,7 @@ a { color: inherit; }
 .hero__title {
   width: 100%;
   font-family: var(--font-display);
-  font-weight: 400;
+  font-weight: 600;
   font-size: var(--h1-size);
   line-height: var(--h1-lh);
   letter-spacing: var(--h1-track);
@@ -272,7 +280,7 @@ a { color: inherit; }
 .program__title {
   padding-top: 10px;
   font-family: var(--font-display);
-  font-weight: 400;
+  font-weight: 600;
   font-size: var(--h2-size);
   line-height: var(--h2-lh);
   letter-spacing: -0.015em;
@@ -458,7 +466,7 @@ a { color: inherit; }
 .moderator__name {
   padding-top: 4px;
   font-family: var(--font-display);
-  font-weight: 400;
+  font-weight: 600;
   font-size: 24px;
   line-height: 32px;
   letter-spacing: -0.0625em;
@@ -530,7 +538,7 @@ a { color: inherit; }
 
 .speaker__name {
   font-family: var(--font-display);
-  font-weight: 400;
+  font-weight: 600;
   font-size: 20px;
   line-height: 32px;
   letter-spacing: -0.05em;
